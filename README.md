@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LeadFlow AI
 
 A Flask CRM for enquiries, leads, Groq-assisted prioritization, follow-ups, approved Gmail replies, reporting, and external webhooks.
@@ -43,3 +44,7 @@ Set `OUTGOING_WEBHOOK_URL` to forward lead events. LeadFlow sends `{event,data}`
 ## Production
 
 Set `SESSION_COOKIE_SECURE=true` behind HTTPS, use a unique strong secret, protect OAuth credentials and token files, use a production WSGI server, backups, monitoring, TLS to MySQL, rate limiting, and a retention policy before internet exposure. No demo data is inserted; dashboard metrics come from the active database.
+=======
+# LeadFlowAI
+AI-powered lead management and sales automation platform that helps businesses capture, organize, track, and manage potential customers. It uses AI to analyze leads, predict conversion possibilities, prioritize high-potential prospects, and improve sales follow-ups through intelligent insights and automation.
+>>>>>>> 340f0c71d7c28c23607961ea0205c0dd0dfa6d1a
