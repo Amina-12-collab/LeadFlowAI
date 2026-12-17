@@ -1,0 +1,4 @@
+async function api(path, options={}) { const res=await fetch(path,{headers:{'Content-Type':'application/json',...(options.headers||{})},...options}); let data={}; try{data=await res.json()}catch{} if(!res.ok) throw new Error(data.error||'Request failed'); return data; }
+function toast(message,type='success'){let el=document.createElement('div');el.className=`toast-message ${type}`;el.textContent=message;document.body.append(el);setTimeout(()=>el.remove(),3200)}
+function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+document.addEventListener('DOMContentLoaded',()=>{const s=document.querySelector('#sidebar-followup-count');if(s)api('/api/followups').then(x=>{s.textContent=x.filter(i=>i.status==='Upcoming').length||''}).catch(()=>{});});

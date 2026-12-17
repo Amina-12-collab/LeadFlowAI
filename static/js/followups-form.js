@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const f=document.querySelector('#follow-form');if(!f)return;f.addEventListener('submit',async e=>{e.preventDefault();const data=Object.fromEntries(new FormData(f));try{await api('/api/followups',{method:'POST',body:JSON.stringify(data)});toast('Follow-up scheduled');location.reload()}catch(err){toast(err.message,'error')}})});

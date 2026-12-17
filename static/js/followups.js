@@ -1,0 +1,1 @@
+async function completeFollowup(id){try{await api('/api/followups/'+id,{method:'PATCH',body:JSON.stringify({status:'Completed'})});toast('Follow-up marked complete');location.reload()}catch(e){toast(e.message,'error')}}
